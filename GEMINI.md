@@ -1,0 +1,1 @@
+Use the Beauty API skills to build backend integrations. Connect the remote server through OAuth when catalogue access is needed. Keep credentials out of code and frontend bundles. External research is separate from catalogue data.

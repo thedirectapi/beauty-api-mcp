@@ -6,9 +6,23 @@ Connect your AI assistant to [The Beauty API](https://thebeautyapi.com) to searc
 
 [API documentation](https://thebeautyapi.com/docs) · [Account dashboard](https://thebeautyapi.com/dashboard) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.thebeautyapi%2Fbeauty)
 
-## Connect GitHub Copilot in VS Code
+## Before you connect
 
-You’ll need a Beauty API account with an active API key. Requests count towards the selected key’s usage. Barcode lookup requires barcode access.
+You’ll need a [Beauty API account](https://thebeautyapi.com) with an active API key. Requests count towards the selected key’s usage. Barcode lookup requires barcode access.
+
+## Connect Gemini CLI
+
+Install the extension from The Direct API’s GitHub repository in your terminal.
+
+```sh
+gemini extensions install https://github.com/thedirectapi/beauty-api-mcp
+```
+
+Start a new Gemini CLI session and run `/mcp auth beauty`. In your browser, sign in to [The Beauty API](https://thebeautyapi.com), select your key and approve read access to your catalogue and account status. Return to Gemini CLI and run `/mcp list` to check the connection.
+
+Try asking “Find CeraVe cleansers and show me their product IDs.” The extension includes six skills for product search, formula details, ingredient filters, catalogue matching, ingredient research and troubleshooting. Your Gemini credentials and your Beauty API key stay separate.
+
+## Connect GitHub Copilot in VS Code
 
 1. In your workspace, copy [mcp.json](mcp.json) to `.vscode/mcp.json`. If you already have a configuration, add just the `beauty` entry under `servers`.
 2. Open the Command Palette, run **MCP: List Servers**, select **beauty** and choose **Start**. Check the server address before trusting it.
