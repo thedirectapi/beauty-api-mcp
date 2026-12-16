@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "beauty": {
+      "url": "https://mcp.thebeautyapi.com/mcp",
+      "headers": {
+        "X-Beauty-Require-Auth": "1"
+      }
+    }
+  }
+}

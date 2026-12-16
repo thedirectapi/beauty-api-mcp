@@ -1,0 +1,15 @@
+{
+  "name": "the-beauty-api",
+  "displayName": "The Beauty API",
+  "version": "0.1.0",
+  "description": "Search skincare and cosmetics, compare ingredients and match barcodes with The Beauty API.",
+  "author": {
+    "name": "The Direct API Pte. Ltd.",
+    "url": "https://thebeautyapi.com"
+  },
+  "homepage": "https://thebeautyapi.com",
+  "repository": "https://github.com/thedirectapi/beauty-api-mcp",
+  "logo": "assets/beauty.png",
+  "keywords": ["beauty", "skincare", "cosmetics", "ingredients", "barcode", "mcp"],
+  "mcpServers": "cursor-mcp.json"
+}

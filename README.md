@@ -10,6 +10,21 @@ Connect your AI assistant to [The Beauty API](https://thebeautyapi.com) to searc
 
 You’ll need a [Beauty API account](https://thebeautyapi.com) with an active API key. Requests count towards the selected key’s usage. Barcode lookup requires barcode access.
 
+## Connect Cursor
+
+The Cursor plugin includes six skills and a connection to [The Beauty API](https://thebeautyapi.com). You can try it from a local checkout with Cursor CLI.
+
+```sh
+git clone https://github.com/thedirectapi/beauty-api-mcp.git
+cursor-agent --plugin-dir ./beauty-api-mcp
+```
+
+In Cursor CLI, run `/mcp list`, select **Beauty (plugin)**, then choose **Manage Server** and **Login**. In the browser, sign in to The Beauty API and select your API key. Approve read access to catalogue data and connection status. Keep the key in your account and out of chat.
+
+Try asking “Look up barcode 769915195941 and show me the product name and brand.” You can also ask Cursor to build a product search or filter products by ingredient.
+
+[Service terms](https://thebeautyapi.com/terms) · [Privacy policy](https://thebeautyapi.com/privacy) · [Support](mailto:support@thedirectapi.com)
+
 ## Connect Gemini CLI
 
 Install the extension from The Direct API’s GitHub repository in your terminal.
