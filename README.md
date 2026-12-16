@@ -8,7 +8,7 @@ Connect your AI assistant to [The Beauty API](https://thebeautyapi.com) to searc
 
 ## Before you connect
 
-You’ll need a [Beauty API account](https://thebeautyapi.com) with an active API key. Requests count towards the selected key’s usage. Barcode lookup requires barcode access.
+You’ll need a [Beauty API account](https://thebeautyapi.com) with an active API key. Sign in before your assistant can list or use the tools. Catalogue requests count towards the selected key’s usage. Barcode lookup requires barcode access.
 
 ## Connect Cursor
 
