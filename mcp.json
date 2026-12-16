@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "beauty": {
+      "type": "http",
+      "url": "https://mcp.thebeautyapi.com/mcp"
+    }
+  }
+}
