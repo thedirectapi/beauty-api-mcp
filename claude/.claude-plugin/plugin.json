@@ -1,0 +1,11 @@
+{
+  "name": "the-beauty-api",
+  "version": "0.1.0",
+  "description": "Search cosmetics and skincare products, compare ingredient lists and match barcodes with The Beauty API.",
+  "author": {
+    "name": "The Beauty API",
+    "url": "https://thebeautyapi.com"
+  },
+  "homepage": "https://thebeautyapi.com",
+  "privacyPolicyUrl": "https://thebeautyapi.com/privacy"
+}
