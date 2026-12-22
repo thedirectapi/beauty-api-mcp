@@ -7,5 +7,16 @@
     "url": "https://thebeautyapi.com"
   },
   "homepage": "https://thebeautyapi.com",
-  "privacyPolicyUrl": "https://thebeautyapi.com/privacy"
+  "privacyPolicyUrl": "https://thebeautyapi.com/privacy",
+  "supportUrl": "https://thebeautyapi.com/faq#contact",
+  "documentationUrl": "https://thebeautyapi.com/plugins",
+  "termsOfServiceUrl": "https://thebeautyapi.com/terms",
+  "repository": "https://github.com/thedirectapi/beauty-api-mcp",
+  "keywords": [
+    "skincare",
+    "cosmetics",
+    "ingredients",
+    "barcode",
+    "beauty"
+  ]
 }
